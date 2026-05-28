@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login CCS STORE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <div class="logo">
+            <h1>CCS STORE</h1>
+            <p>Sistema de Almacén</p>
+        </div>
+
+        
+        <div class="login">
+
+            <h2>Iniciar Sesión</h2>
+
+            
+            <input type="text" id="usuario" placeholder="Usuario">
+
+            <input type="password" id="password" placeholder="Contraseña">
+
+           
+            <button onclick="iniciarSesion()">
+                Ingresar
+            </button>
+            <button onclick="registrarse()">
+                registrar
+            </button>
+            
+            
+
+        </div>
+
+    </div>
+
+    
+    <script>
+
+    
+        let usuarioGuardado = "admin";
+        let passwordGuardada = "1234";
+
+        
+        function registrarUsuario(){
+
+            let nuevoUsuario = document.getElementById("nuevoUsuario").value;
+            let nuevaPassword = document.getElementById("nuevaPassword").value;
+
+            if(nuevoUsuario === "" || nuevaPassword === ""){
+                alert("Complete todos los campos");
+                return;
+            }
+
+            usuarioGuardado = nuevoUsuario;
+            passwordGuardada = nuevaPassword;
+
+            alert("Usuario registrado correctamente");
+
+            
+            document.getElementById("nuevoUsuario").value = "";
+            document.getElementById("nuevaPassword").value = "";
+
+        }
+
+        
+        function iniciarSesion(){
+
+            let usuario = document.getElementById("usuario").value;
+            let password = document.getElementById("password").value;
+
+            if(usuario === usuarioGuardado && password === passwordGuardada){
+
+               
+                 window.location.href = "inicio.html";
+                 
+                
+            
+            }else{
+
+                alert("Usuario o contraseña incorrectos");
+
+            }
+            
+        }
+        function registrarse(){
+               
+                 window.location.href = "registro.html";
+                 } 
+
+    </script>
+
+</body>
+</html>

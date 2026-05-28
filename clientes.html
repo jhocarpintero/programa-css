@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes</title>
+
+    <link rel="stylesheet" href="clientes.css">
+
+</head>
+<body>
+
+    <!-- MENU -->
+    <div class="menu">
+
+        <h2>CCS STORE</h2>
+
+        <ul>
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="clientes.html">Clientes</a></li>
+            <li><a href="productos.html">producto</a></li>
+            <li><a href="inventario.html">inventario</a></li>
+            <li><a href="">compras</a></li>
+            <li><a href="">ventas</a></li>
+            <li><a href="">reportes</a></li>
+            <li><a href="">configuaracion</a></li>
+            
+        </ul>
+
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="contenido">
+
+        <div class="titulo">
+            <h1>Gestión de Clientes</h1>
+            <p>Agregar y eliminar clientes</p>
+        </div>
+
+        <!-- FORMULARIO -->
+        <div class="formulario">
+
+            <input type="text" id="nombre" placeholder="Nombre del cliente">
+
+            <input type="text" id="telefono" placeholder="Teléfono">
+
+            <input type="email" id="correo" placeholder="Correo">
+
+            <!-- BOTON FUNCIONAL -->
+            <button class="btn" onclick="agregarCliente()">
+                Agregar Cliente
+            </button>
+
+        </div>
+
+        <!-- TABLA -->
+        <div class="tabla">
+
+            <table id="tablaClientes">
+
+                <tr>
+                    <th>Nombre</th>
+                    <th>Teléfono</th>
+                    <th>Correo</th>
+                    <th>Acción</th>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <!-- SCRIPT -->
+    <script>
+
+        // FUNCION PARA AGREGAR CLIENTES
+        function agregarCliente(){
+
+            // OBTENER DATOS
+            let nombre = document.getElementById("nombre").value;
+            let telefono = document.getElementById("telefono").value;
+            let correo = document.getElementById("correo").value;
+
+            // VALIDAR CAMPOS
+            if(nombre === "" || telefono === "" || correo === ""){
+                alert("Complete todos los campos");
+                return;
+            }
+
+            // LLAMAR TABLA
+            let tabla = document.getElementById("tablaClientes");
+
+            // CREAR FILA
+            let fila = tabla.insertRow();
+
+            // CREAR CELDAS
+            let celda1 = fila.insertCell(0);
+            let celda2 = fila.insertCell(1);
+            let celda3 = fila.insertCell(2);
+            let celda4 = fila.insertCell(3);
+
+            // AGREGAR DATOS
+            celda1.innerHTML = nombre;
+            celda2.innerHTML = telefono;
+            celda3.innerHTML = correo;
+
+            // BOTON ELIMINAR
+            celda4.innerHTML = `
+                <button class="eliminar" onclick="eliminarCliente(this)">
+                    Eliminar
+                </button>
+            `;
+
+            // LIMPIAR INPUTS
+            document.getElementById("nombre").value = "";
+            document.getElementById("telefono").value = "";
+            document.getElementById("correo").value = "";
+
+        }
+
+        // FUNCION ELIMINAR
+        function eliminarCliente(boton){
+
+            let fila = boton.parentNode.parentNode;
+
+            fila.remove();
+
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario CCS STORE</title>
+
+    
+    <link rel="stylesheet" href="inventario.css">
+
+</head>
+<body>
+
+   
+    <div class="menu">
+
+        <h2>CCS STORE</h2>
+
+        <ul>
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="clientes.html">Clientes</a></li>
+            <li><a href="productos.html">producto</a></li>
+            <li><a href="inventario.html">inventario</a></li>
+            <li><a href="">compras</a></li>
+            <li><a href="">ventas</a></li>
+            <li><a href="">reportes</a></li>
+            <li><a href="">configuaracion</a></li>
+            
+        </ul>
+
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="contenido">
+
+        <!-- TITULO -->
+        <div class="titulo">
+            <h1>Panel de Inventario</h1>
+            <p>Control de productos y stock</p>
+        </div>
+
+        <!-- BUSCADOR -->
+        <div class="buscador">
+
+            <input 
+                type="text" 
+                id="buscar"
+                placeholder="Buscar producto..."
+            >
+
+        </div>
+
+        <!-- FORMULARIO -->
+        <div class="formulario">
+
+            <input 
+                type="text" 
+                id="producto"
+                placeholder="Nombre del producto"
+            >
+
+            <input 
+                type="text" 
+                id="categoria"
+                placeholder="Categoría"
+            >
+
+            <input 
+                type="number" 
+                id="precio"
+                placeholder="Precio"
+            >
+
+            <input 
+                type="number" 
+                id="cantidad"
+                placeholder="Cantidad"
+            >
+
+            <!-- TIPO -->
+            <select id="movimiento">
+
+                <option value="Entrada">
+                    Entrada
+                </option>
+
+                <option value="Salida">
+                    Salida
+                </option>
+
+            </select>
+
+            <!-- BOTON -->
+            <button id="btnGuardar">
+                registrar producto 
+            </button>
+
+        </div>
+
+        <!-- TABLA -->
+        <div class="tabla">
+
+            <table id="tablaInventario">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Producto</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                        <th>Movimiento</th>
+                        <th>Acciones</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <!-- PRODUCTOS -->
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="inventario.js"></script>
+
+</body>
+</html>

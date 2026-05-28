@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro CCS STORE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="contenedor">
+
+       
+        <div class="logo">
+            <h1>CCS STORE</h1>
+            <p>Crear Cuenta</p>
+        </div>
+
+       
+        <div class="login">
+
+            <h2>Registrarse</h2>
+
+           
+            <input type="text" id="nuevoUsuario" placeholder="Nuevo usuario">
+
+            <input type="password" id="nuevaPassword" placeholder="Nueva contraseña">
+
+            
+            <button onclick="registrarUsuario()">
+                Registrar
+            </button>
+
+            
+            <button onclick="volverLogin()">
+                Volver al Login
+            </button>
+
+        </div>
+
+    </div>
+
+   
+    <script>
+
+        
+        function registrarUsuario(){
+
+            let usuario = document.getElementById("nuevoUsuario").value;
+            let password = document.getElementById("nuevaPassword").value;
+
+            
+            if(usuario === "" || password === ""){
+
+                alert("Complete todos los campos");
+                return;
+
+            }
+
+           
+            localStorage.setItem("usuario", usuario);
+            localStorage.setItem("password", password);
+
+            alert("Usuario registrado correctamente");
+
+            
+            window.location.href = "iniciar secion.html";
+
+        }
+
+        function volverLogin(){
+
+            window.location.href = "login.html";
+
+        }
+
+    </script>
+
+</body>
+</html>

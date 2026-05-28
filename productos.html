@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+
+    <link rel="stylesheet" href="productos.css">
+
+</head>
+<body>
+
+    <!-- MENU -->
+    <div class="menu">
+
+        <h2>CCS STORE</h2>
+
+        <ul>
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="clientes.html">Clientes</a></li>
+            <li><a href="productos.html">producto</a></li>
+            <li><a href="inventario.html">inventario</a></li>
+            <li><a href="">compras</a></li>
+            <li><a href="">ventas</a></li>
+            <li><a href="">reportes</a></li>
+            <li><a href="">configuaracion</a></li>
+        </ul>
+
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="contenido">
+
+        <div class="titulo">
+            <h1>Gestión de Productos</h1>
+            <p>Agregar, editar y eliminar productos</p>
+        </div>
+
+        <!-- FORMULARIO -->
+        <div class="formulario">
+
+            <input type="text" id="producto" placeholder="Nombre del producto">
+
+            <input type="text" id="categoria" placeholder="Categoría">
+
+            <input type="number" id="precio" placeholder="Precio">
+
+            <input type="number" id="stock" placeholder="Stock">
+
+            <button id="btnAgregar">
+                Agregar Producto
+            </button>
+
+        </div>
+
+        <!-- BUSCADOR -->
+        <div class="buscador">
+
+            <input type="text" id="buscar" placeholder="Buscar producto">
+
+        </div>
+
+        <!-- TABLA -->
+        <div class="tabla">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Producto</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                        <th>Acciones</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="tablaProductos">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="productos.js"></script>
+
+</body>
+</html>

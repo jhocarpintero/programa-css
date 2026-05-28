@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body{
+    display: flex;
+    background: #f4f4f4;
+}
+
+/* MENU */
+
+.menu{
+    width: 230px;
+    height: 100vh;
+    background: #081b33;
+    padding: 20px;
+    position: fixed;
+}
+
+.menu h2{
+    color: white;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.menu ul{
+    list-style: none;
+}
+
+.menu ul li{
+    margin-bottom: 15px;
+}
+
+.menu ul li a{
+    display: block;
+    padding: 15px;
+    background: #10294d;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover{
+    background: #1565ff;
+}
+
+/* CONTENIDO */
+
+.contenido{
+    margin-left: 250px;
+    width: 100%;
+    padding: 20px;
+}
+
+/* TITULO */
+
+.titulo{
+    margin-bottom: 20px;
+}
+
+.titulo h1{
+    color: #081b33;
+}
+
+.titulo p{
+    color: gray;
+}
+
+/* BUSCADOR */
+
+.buscador{
+    margin-bottom: 20px;
+}
+
+.buscador input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    outline: none;
+}
+
+/* FORMULARIO */
+
+.formulario{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+.formulario input,
+.formulario select{
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    outline: none;
+}
+
+#btnGuardar{
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #1565ff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btnGuardar:hover{
+    background: #0d4ed1;
+}
+
+/* TABLA */
+
+.tabla{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+    overflow-x: auto;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th{
+    background: #1565ff;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+table td{
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+/* BOTONES */
+
+.editar{
+    background: orange;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.eliminar{
+    background: red;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.editar:hover{
+    background: darkorange;
+}
+
+.eliminar:hover{
+    background: darkred;
+}
